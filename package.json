@@ -1,0 +1,61 @@
+{
+  "name": "tiny-theming-engine",
+  "version": "1.0.0",
+  "description": "A lightweight, framework-agnostic theming engine with a ready-to-use React toggle button.",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "rollup -c rollup.config.cjs",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/tiny-theming-engine.git"
+  },
+  "homepage": "https://github.com/yourusername/tiny-theming-engine#readme",
+  "bugs": {
+    "url": "https://github.com/yourusername/tiny-theming-engine/issues"
+  },
+  "keywords": [
+    "theme",
+    "theming",
+    "dark-mode",
+    "light-mode",
+    "react",
+    "css-variables",
+    "frontend",
+    "ui",
+    "theme-switcher",
+    "lightweight"
+  ],
+  "author": {
+    "name": "ArunKumar Menon",
+    "email": "menonarun20@gmail.com"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0",
+    "@babel/preset-react": "^7.26.0",
+    "@rollup/plugin-babel": "^6.0.4",
+    "@rollup/plugin-commonjs": "^25.0.7",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "rollup": "^4.52.5"
+  }
+}
