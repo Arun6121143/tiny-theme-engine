@@ -1,6 +1,6 @@
 {
   "name": "tiny-theming-engine",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A lightweight, framework-agnostic theming engine with a ready-to-use React toggle button.",
   "main": "dist/index.js",
   "module": "dist/index.esm.js",
